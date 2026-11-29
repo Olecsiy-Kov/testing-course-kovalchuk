@@ -25,6 +25,7 @@
 | № | Тема | Тека |
 | --- | --- | --- |
 | 1 | Аналіз вимог і ризиків навчального вебзастосунку | [docs/lab01](docs/lab01/) |
+| 2 | Статичне тестування коду і контрольні точки якості | [docs/lab02](docs/lab02/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -33,6 +34,16 @@
 - [03-risk-register.md](docs/lab01/03-risk-register.md) — реєстр ризиків
 - [04-traceability.md](docs/lab01/04-traceability.md) — матриця простежуваності
 - [acceptance/](docs/lab01/acceptance/) — критерії приймання у форматі Gherkin
+
+### Лабораторна робота № 2 — зміст
+
+Запит на злиття для рецензування: [feature/group-report → main](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/pull/1) (лишається відкритим і заблокованим).
+
+- [01-code-review.md](docs/lab02/01-code-review.md) — рецензія запиту на злиття
+- [02-static-analysis.md](docs/lab02/02-static-analysis.md) — посилена конфігурація Ruff і розбір зауважень
+- [03-sast.md](docs/lab02/03-sast.md) — Semgrep, taint-правило і власне правило
+- [04-quality-gates.md](docs/lab02/04-quality-gates.md) — контрольні точки якості на трьох рівнях
+- Конфігурація: [app/pyproject.toml](app/pyproject.toml), [.pre-commit-config.yaml](.pre-commit-config.yaml), [.github/workflows/static-checks.yml](.github/workflows/static-checks.yml), [rules/](rules/)
 
 ## Використання ШІ
 
