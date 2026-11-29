@@ -1,0 +1,17 @@
+rules:
+  - id: shell-command-from-fstring
+    languages: [python]
+    severity: ERROR
+    message: >-
+      Команду оболонки зібрано з f-рядка і запущено з shell=True. Змінна частина
+      f-рядка може містити метасимволи оболонки (CWE-78). Передайте команду
+      списком аргументів без shell=True.
+    metadata:
+      cwe: "CWE-78: OS Command Injection"
+    pattern-either:
+      - pattern: subprocess.$FUNC(f"...", ..., shell=True, ...)
+      - patterns:
+          - pattern-inside: |
+              $CMD = f"..."
+              ...
+          - pattern: subprocess.$FUNC($CMD, ..., shell=True, ...)
