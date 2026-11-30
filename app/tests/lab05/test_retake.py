@@ -23,3 +23,12 @@ def test_exam_on_tuesday_gives_tuesday_a_week_later():
     result = retake_date(exam, SEMESTER_END)
     # Assert
     assert result == date(2026, 11, 10)
+
+
+def test_saturday_moves_to_monday():
+    # Arrange
+    exam = date(2026, 11, 7)  # субота, +7 — теж субота 14.11
+    # Act
+    result = retake_date(exam, SEMESTER_END)
+    # Assert
+    assert result == date(2026, 11, 16)
