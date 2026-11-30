@@ -28,6 +28,7 @@
 | 2 | Статичне тестування коду і контрольні точки якості | [docs/lab02](docs/lab02/) |
 | 3 | Проєктування тестових випадків | [docs/lab03](docs/lab03/) |
 | 4 | Тест-план на основі ризиків, дослідницьке тестування, звіти про дефекти | [docs/lab04](docs/lab04/) |
+| 5 | Модульне тестування, TDD і тестові дублери | [docs/lab05](docs/lab05/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -69,6 +70,16 @@
 - [06-test-summary.md](docs/lab04/06-test-summary.md) — звіт про завершення тестування
 - [test-data/](docs/lab04/test-data/) — файли для відтворення дефектів
 - Шаблон звіту: [.github/ISSUE_TEMPLATE/bug_report.yml](.github/ISSUE_TEMPLATE/bug_report.yml)
+
+### Лабораторна робота № 5 — зміст
+
+Застосунок оновлено до версії 0.5.0 (`app-lab05`). Останні запуски CI з тестами й покриттям: [Actions → static-checks на main](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/actions/workflows/static-checks.yml?query=branch%3Amain), HTML-звіт покриття — артефакт `coverage-html`.
+
+- [01-automation.md](docs/lab05/01-automation.md) — тестові випадки ЛР 3 як параметризовані тести з `xfail(strict=True)`
+- [02-tdd.md](docs/lab05/02-tdd.md) — протокол TDD для Р-21 ([PR #32](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/pull/32), історія комітів)
+- [03-doubles.md](docs/lab05/03-doubles.md) — тестові дублери для Р-20, дефекти #27–#30
+- [04-coverage.md](docs/lab05/04-coverage.md) — аналіз покриття
+- Код і тести: [retake.py](app/src/student_portal/retake.py), [app/tests/lab05/](app/tests/lab05/)
 
 ## Використання ШІ
 
