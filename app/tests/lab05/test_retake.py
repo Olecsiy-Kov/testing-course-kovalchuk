@@ -1,0 +1,16 @@
+"""Р-21: дата перескладання. Тести написано до коду (TDD)."""
+
+from datetime import date
+
+from student_portal.retake import retake_date
+
+SEMESTER_END = date(2026, 12, 31)
+
+
+def test_exam_on_monday_gives_monday_a_week_later():
+    # Arrange
+    exam = date(2026, 11, 2)  # понеділок
+    # Act
+    result = retake_date(exam, SEMESTER_END)
+    # Assert
+    assert result == date(2026, 11, 9)
