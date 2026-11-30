@@ -41,3 +41,13 @@ def test_sunday_moves_to_monday():
     result = retake_date(exam, SEMESTER_END)
     # Assert
     assert result == date(2026, 11, 16)
+
+
+def test_holiday_moves_to_next_working_day():
+    # Arrange
+    exam = date(2026, 11, 2)
+    holidays = [date(2026, 11, 9)]  # понеділок — свято
+    # Act
+    result = retake_date(exam, SEMESTER_END, holidays)
+    # Assert
+    assert result == date(2026, 11, 10)
