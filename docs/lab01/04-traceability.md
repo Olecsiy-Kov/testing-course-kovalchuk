@@ -23,7 +23,8 @@
 | Р-15 | — | — | US-2: «Administrator adds a student with valid data», «Student with invalid data is not created» (домен пошти); US-3: «Grades are not available without logging in» |
 | Р-16 | РП-10 | — | **Прогалина:** сценарії відкладено до відповіді замовника на питання Д-18 |
 | Р-17 | РП-13 | ЯВ-01 | — |
-| Р-18 | РП-14 | — | — |
+| Р-18 | РП-14, РП-18 | — | — |
+| Р-19 | РП-16, РП-17, РП-12 | — | — (сценаріїв Gherkin немає; перевірено сесією ХС-01) |
 
 ## 1а. Вимоги → тестові випадки (ЛР 3)
 
@@ -33,6 +34,18 @@
 | Р-17 | Таблиця рішень, граничні значення середнього | [ТВ-DT-01…20](../lab03/02-decision-table.md) | ТВ-DT-07, ТВ-DT-20 |
 | Р-18 | Переходи станів | [ТВ-ST-01…19](../lab03/03-state-transitions.md) | ТВ-ST-08, ТВ-ST-16, ТВ-ST-19 |
 | Р-04, Р-05 (межа 0…100 балів) | Граничні значення | ТВ-BVA-01…04 (через `correct_grade`) | — |
+
+## 1б. Вимоги → хартії сесій і звіти про дефекти (ЛР 4)
+
+| Вимога | Ризики | Хартії | Дефекти | Питання |
+| --- | --- | --- | --- | --- |
+| Р-08 | РП-03, РП-15 | ХС-02 (виправлення через консоль) | [#5](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/5), [#6](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/6), [#7](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/7), [#8](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/8) | — |
+| Р-17 | РП-13 | ХС-02 (пункт 4) | [#9](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/9) | [#21](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/21) |
+| Р-18 | РП-14, РП-18 | ХС-02 | [#10](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/10), [#11](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/11), [#18](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/18) | — |
+| Р-19 | РП-16, РП-17, РП-12 | [ХС-01](../lab04/02-session-1.md) | [#12](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/12)–[#17](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/17) | [#22](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/22)–[#25](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/25) |
+| Р-02 | РП-09 | ХС-01 | [#14](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/14) | — |
+| Р-13 / цілісність | РП-06 | [ХС-02](../lab04/03-session-2.md) | [#19](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/19) | — |
+| Правила консолі | РП-12, РП-18 | ХС-02 | [#18](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/18), [#20](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues/20) | — |
 
 ## 2. Ризики високого рівня → перевірки
 

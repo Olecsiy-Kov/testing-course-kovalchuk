@@ -27,6 +27,7 @@
 | 1 | Аналіз вимог і ризиків навчального вебзастосунку | [docs/lab01](docs/lab01/) |
 | 2 | Статичне тестування коду і контрольні точки якості | [docs/lab02](docs/lab02/) |
 | 3 | Проєктування тестових випадків | [docs/lab03](docs/lab03/) |
+| 4 | Тест-план на основі ризиків, дослідницьке тестування, звіти про дефекти | [docs/lab04](docs/lab04/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -55,6 +56,19 @@
 - [03-state-transitions.md](docs/lab03/03-state-transitions.md) — переходи станів (Р-18)
 - [04-summary.md](docs/lab03/04-summary.md) — покриття, знайдені відмови, питання до замовника
 - Простежуваність доповнено: [docs/lab01/04-traceability.md](docs/lab01/04-traceability.md), ризики РП-13, РП-14 у [реєстрі](docs/lab01/03-risk-register.md)
+
+### Лабораторна робота № 4 — зміст
+
+Застосунок оновлено до версії 0.4.0 (`app-lab04`). Звіти про дефекти: [issues з міткою bug](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues?q=is%3Aissue+label%3Abug), питання до замовника: [issues з міткою question](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/issues?q=is%3Aissue+label%3Aquestion).
+
+- [01-test-plan.md](docs/lab04/01-test-plan.md) — тест-план випуску 0.4.0 на основі ризиків
+- [02-session-1.md](docs/lab04/02-session-1.md) — сесія ХС-01: імпорт CSV
+- [03-session-2.md](docs/lab04/03-session-2.md) — сесія ХС-02: консоль деканату
+- [04-defects.md](docs/lab04/04-defects.md) — зведення дефектів і питань
+- [05-root-cause.md](docs/lab04/05-root-cause.md) — аналіз першопричини «п'ять чому»
+- [06-test-summary.md](docs/lab04/06-test-summary.md) — звіт про завершення тестування
+- [test-data/](docs/lab04/test-data/) — файли для відтворення дефектів
+- Шаблон звіту: [.github/ISSUE_TEMPLATE/bug_report.yml](.github/ISSUE_TEMPLATE/bug_report.yml)
 
 ## Використання ШІ
 
