@@ -2,12 +2,15 @@
 
 from datetime import date
 
+import pytest
 from hypothesis import HealthCheck, given, settings
 from hypothesis import strategies as st
 
 from student_portal.grades import Grade
 from student_portal.people import Funding, Student
 from student_portal.status import Status
+
+pytestmark = pytest.mark.integration
 
 # Кожен приклад відкочує власну точку збереження, тому спільна фікстура безпечна
 per_example = settings(
