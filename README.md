@@ -29,6 +29,7 @@
 | 3 | Проєктування тестових випадків | [docs/lab03](docs/lab03/) |
 | 4 | Тест-план на основі ризиків, дослідницьке тестування, звіти про дефекти | [docs/lab04](docs/lab04/) |
 | 5 | Модульне тестування, TDD і тестові дублери | [docs/lab05](docs/lab05/) |
+| 6 | Мутаційне тестування, властивості, Testcontainers | [docs/lab06](docs/lab06/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -80,6 +81,15 @@
 - [03-doubles.md](docs/lab05/03-doubles.md) — тестові дублери для Р-20, дефекти #27–#30
 - [04-coverage.md](docs/lab05/04-coverage.md) — аналіз покриття
 - Код і тести: [retake.py](app/src/student_portal/retake.py), [app/tests/lab05/](app/tests/lab05/)
+
+### Лабораторна робота № 6 — зміст
+
+Застосунок оновлено до версії 0.6.0 (`app-lab06`). Інтеграційні тести на PostgreSQL виконуються в CI у завданні `tests`: [Actions → static-checks на main](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/actions/workflows/static-checks.yml?query=branch%3Amain).
+
+- [01-mutation.md](docs/lab06/01-mutation.md) — мутаційний аналіз mutmut: 94,4 % → 100 %
+- [02-properties.md](docs/lab06/02-properties.md) — властивості Hypothesis, експеримент зі стратегіями для дефекту #9
+- [03-integration.md](docs/lab06/03-integration.md) — інтеграційні тести Р-22 з Testcontainers, дефекти #36–#39
+- Тести: [app/tests/lab06/](app/tests/lab06/)
 
 ## Використання ШІ
 
