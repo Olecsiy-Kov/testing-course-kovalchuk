@@ -2,11 +2,16 @@
 
 from datetime import date, timedelta
 
+MIN_DAYS_AFTER_EXAM = 7
+SATURDAY = 5
+
+
+def _is_working_day(day: date) -> bool:
+    return day.weekday() < SATURDAY
+
 
 def retake_date(exam_date: date, semester_end: date, holidays=()) -> date:
-    result = exam_date + timedelta(days=7)
-    if result.weekday() == 5:
-        result += timedelta(days=2)
-    if result.weekday() == 6:
+    result = exam_date + timedelta(days=MIN_DAYS_AFTER_EXAM)
+    while not _is_working_day(result):
         result += timedelta(days=1)
     return result
