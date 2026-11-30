@@ -30,6 +30,7 @@
 | 4 | Тест-план на основі ризиків, дослідницьке тестування, звіти про дефекти | [docs/lab04](docs/lab04/) |
 | 5 | Модульне тестування, TDD і тестові дублери | [docs/lab05](docs/lab05/) |
 | 6 | Мутаційне тестування, властивості, Testcontainers | [docs/lab06](docs/lab06/) |
+| 7 | Тестування REST API, контрактне тестування | [docs/lab07](docs/lab07/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -90,6 +91,15 @@
 - [02-properties.md](docs/lab06/02-properties.md) — властивості Hypothesis, експеримент зі стратегіями для дефекту #9
 - [03-integration.md](docs/lab06/03-integration.md) — інтеграційні тести Р-22 з Testcontainers, дефекти #36–#39
 - Тести: [app/tests/lab06/](app/tests/lab06/)
+
+### Лабораторна робота № 7 — зміст
+
+Застосунок оновлено до версії 0.7.0 (`app-lab07`). Тести API і контрактні тести виконуються в CI у завданні `tests`: [Actions → static-checks на main](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/actions/workflows/static-checks.yml?query=branch%3Amain).
+
+- [01-api-tests.md](docs/lab07/01-api-tests.md) — тести ресурсів студентів і оцінок, таблиця доступу (дефекти #41–#46)
+- [02-schemathesis.md](docs/lab07/02-schemathesis.md) — Schemathesis з двома ролями
+- [03-contract.md](docs/lab07/03-contract.md) — контракт Pact сервісу деканату (#47, #48)
+- Тести: [app/tests/lab07/](app/tests/lab07/), контракт: [pacts/dean-office-student-portal.json](app/tests/lab07/contract/pacts/dean-office-student-portal.json)
 
 ## Використання ШІ
 
