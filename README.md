@@ -31,6 +31,7 @@
 | 5 | Модульне тестування, TDD і тестові дублери | [docs/lab05](docs/lab05/) |
 | 6 | Мутаційне тестування, властивості, Testcontainers | [docs/lab06](docs/lab06/) |
 | 7 | Тестування REST API, контрактне тестування | [docs/lab07](docs/lab07/) |
+| 8 | E2E-тестування з Playwright | [docs/lab08](docs/lab08/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -100,6 +101,15 @@
 - [02-schemathesis.md](docs/lab07/02-schemathesis.md) — Schemathesis з двома ролями
 - [03-contract.md](docs/lab07/03-contract.md) — контракт Pact сервісу деканату (#47, #48)
 - Тести: [app/tests/lab07/](app/tests/lab07/), контракт: [pacts/dean-office-student-portal.json](app/tests/lab07/contract/pacts/dean-office-student-portal.json)
+
+### Лабораторна робота № 8 — зміст
+
+Застосунок оновлено до версії 0.8.0 (`app-lab08`). E2E-тести виконуються в CI у завданні `tests` після встановлення Chromium: [Actions → static-checks на main](https://github.com/Olecsiy-Kov/testing-course-kovalchuk/actions/workflows/static-checks.yml?query=branch%3Amain).
+
+- [01-scenarios.md](docs/lab08/01-scenarios.md) — сценарії Р-25 для трьох ролей, дефекти #50–#55
+- [02-flakiness.md](docs/lab08/02-flakiness.md) — експеримент з нестабільністю
+- [03-trace.md](docs/lab08/03-trace.md) — розбір трасування Playwright
+- Тести і Page Object: [app/tests/lab08/](app/tests/lab08/)
 
 ## Використання ШІ
 
