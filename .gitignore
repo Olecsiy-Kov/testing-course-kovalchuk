@@ -1,0 +1,5 @@
+# Артефакти вимірювання покриття (ЛР 5)
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
