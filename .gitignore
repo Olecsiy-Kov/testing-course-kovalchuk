@@ -3,3 +3,7 @@
 .coverage.*
 htmlcov/
 coverage.xml
+
+# Звіти конвеєра CI (ЛР 9)
+app/reports/
+app/test-results/
