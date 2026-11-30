@@ -26,6 +26,7 @@
 | --- | --- | --- |
 | 1 | Аналіз вимог і ризиків навчального вебзастосунку | [docs/lab01](docs/lab01/) |
 | 2 | Статичне тестування коду і контрольні точки якості | [docs/lab02](docs/lab02/) |
+| 3 | Проєктування тестових випадків | [docs/lab03](docs/lab03/) |
 
 ### Лабораторна робота № 1 — зміст
 
@@ -44,6 +45,16 @@
 - [03-sast.md](docs/lab02/03-sast.md) — Semgrep, taint-правило і власне правило
 - [04-quality-gates.md](docs/lab02/04-quality-gates.md) — контрольні точки якості на трьох рівнях
 - Конфігурація: [app/pyproject.toml](app/pyproject.toml), [.pre-commit-config.yaml](.pre-commit-config.yaml), [.github/workflows/static-checks.yml](.github/workflows/static-checks.yml), [rules/](rules/)
+
+### Лабораторна робота № 3 — зміст
+
+Застосунок оновлено до версії 0.3.0 (`app-lab03`).
+
+- [01-ep-bva.md](docs/lab03/01-ep-bva.md) — класи еквівалентності та граничні значення (Р-08)
+- [02-decision-table.md](docs/lab03/02-decision-table.md) — таблиця рішень (Р-17)
+- [03-state-transitions.md](docs/lab03/03-state-transitions.md) — переходи станів (Р-18)
+- [04-summary.md](docs/lab03/04-summary.md) — покриття, знайдені відмови, питання до замовника
+- Простежуваність доповнено: [docs/lab01/04-traceability.md](docs/lab01/04-traceability.md), ризики РП-13, РП-14 у [реєстрі](docs/lab01/03-risk-register.md)
 
 ## Використання ШІ
 
