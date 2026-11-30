@@ -55,7 +55,9 @@ max-complexity = 10
 "tests/**" = ["S101"]
 # Базова лінія (ЛР 7): create_app — фабрика FastAPI, складність дають вкладені
 # обробники запитів, кожен з яких простий. Код застосунку викладача не змінюємо.
-"src/student_portal/api.py" = ["C901"]
+# S311 (ЛР 8): random задає імітовану затримку мережі PORTAL_MAX_DELAY, а не секрет —
+# хибне спрацювання.
+"src/student_portal/api.py" = ["C901", "S311"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
