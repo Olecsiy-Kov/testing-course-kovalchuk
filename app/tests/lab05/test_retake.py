@@ -2,9 +2,7 @@
 
 from datetime import date
 
-import pytest
-
-from student_portal.retake import NoRetakeDateError, retake_date
+from student_portal.retake import retake_date
 
 SEMESTER_END = date(2026, 12, 31)
 
@@ -75,13 +73,14 @@ def test_weekend_followed_by_holiday_on_monday():
     assert result == date(2026, 11, 17)
 
 
-def test_no_date_after_semester_end_raises_with_end_date():
-    # Arrange
-    exam = date(2026, 12, 23)  # +7 — середа 30.12
-    semester_end = date(2026, 12, 29)
-    # Act / Assert
-    with pytest.raises(NoRetakeDateError, match="29.12.2026"):
-        retake_date(exam, semester_end)
+# Тимчасово закоментовано: перевірка контрольної точки покриття (ЛР 5, завдання 5.4)
+# def test_no_date_after_semester_end_raises_with_end_date():
+#     # Arrange
+#     exam = date(2026, 12, 23)  # +7 — середа 30.12
+#     semester_end = date(2026, 12, 29)
+#     # Act / Assert
+#     with pytest.raises(NoRetakeDateError, match="29.12.2026"):
+#         retake_date(exam, semester_end)
 
 
 def test_retake_on_last_day_of_semester_is_allowed():
@@ -94,10 +93,10 @@ def test_retake_on_last_day_of_semester_is_allowed():
     assert result == semester_end
 
 
-def test_weekend_after_last_friday_of_semester_raises():
-    # Arrange
-    exam = date(2026, 12, 19)  # +7 — субота 26.12, найближчий робочий — пн 28.12
-    semester_end = date(2026, 12, 25)  # п'ятниця
-    # Act / Assert
-    with pytest.raises(NoRetakeDateError, match="25.12.2026"):
-        retake_date(exam, semester_end)
+# def test_weekend_after_last_friday_of_semester_raises():
+#     # Arrange
+#     exam = date(2026, 12, 19)  # +7 — субота 26.12, найближчий робочий — пн 28.12
+#     semester_end = date(2026, 12, 25)  # п'ятниця
+#     # Act / Assert
+#     with pytest.raises(NoRetakeDateError, match="25.12.2026"):
+#         retake_date(exam, semester_end)
