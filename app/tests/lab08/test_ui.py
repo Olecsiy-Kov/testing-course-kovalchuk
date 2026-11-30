@@ -8,6 +8,8 @@ from playwright.sync_api import expect
 from .conftest import known_defect
 from .pages.students_page import StudentsPage
 
+pytestmark = pytest.mark.e2e
+
 # --- Вхід --------------------------------------------------------------------
 
 
