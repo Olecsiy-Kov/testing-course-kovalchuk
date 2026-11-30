@@ -51,3 +51,23 @@ def test_holiday_moves_to_next_working_day():
     result = retake_date(exam, SEMESTER_END, holidays)
     # Assert
     assert result == date(2026, 11, 10)
+
+
+def test_several_holidays_in_a_row():
+    # Arrange
+    exam = date(2026, 11, 2)
+    holidays = [date(2026, 11, 9), date(2026, 11, 10)]
+    # Act
+    result = retake_date(exam, SEMESTER_END, holidays)
+    # Assert
+    assert result == date(2026, 11, 11)
+
+
+def test_weekend_followed_by_holiday_on_monday():
+    # Arrange
+    exam = date(2026, 11, 7)  # +7 — субота 14.11
+    holidays = [date(2026, 11, 16)]
+    # Act
+    result = retake_date(exam, SEMESTER_END, holidays)
+    # Assert
+    assert result == date(2026, 11, 17)
